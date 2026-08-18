@@ -1,0 +1,43 @@
+# Python environment for ICI_Prediction_Models_Benchmark_2025
+#
+# The notebooks under code/ were originally authored on a conda env ("precise_env",
+# Python 3.8). There is no upstream lockfile, so these pins are a coherent, mutually
+# compatible stack (numpy<2 / pandas<2.3 / matplotlib<3.9 era) that runs all of the
+# libraries the notebooks import. Install into a venv:
+#
+#   python3 -m venv .venv
+#   .venv/bin/pip install -r requirements.txt
+#   .venv/bin/python -m ipykernel install --user --name precise_env --display-name precise_env
+
+# Core scientific stack (pinned anchors for a coherent resolution)
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+matplotlib==3.8.4
+scikit-learn==1.5.2
+
+# Single-cell / bioinformatics
+scanpy==1.10.4
+anndata==0.10.9
+bbknn
+scrublet
+
+# Bulk RNA-seq normalization (FPKM/TPM/CPM/TMM)
+rnanorm
+
+# Stats / plotting / utils used across notebooks
+statsmodels
+seaborn==0.13.2
+upsetplot
+tqdm
+
+# Graph clustering backends for scanpy (sc.tl.leiden, bbknn)
+igraph
+leidenalg
+numba
+
+# Jupyter runtime
+jupyterlab
+notebook
+ipykernel
+nbconvert
